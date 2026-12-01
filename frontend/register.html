@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="display:block;">
+
+  <div class="auth-page">
+    <div class="auth-card">
+      <h1>Create your account</h1>
+      <p class="sub">Join the platform to learn, discuss and track your progress.</p>
+
+      <div class="form-row">
+        <label for="name">Full name</label>
+        <input type="text" id="name" autocomplete="name" maxlength="60">
+        <div class="field-error" id="name-error"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="text" id="email" autocomplete="email" maxlength="80">
+        <div class="field-error" id="email-error"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="password">Password</label>
+        <div class="pw-wrap">
+          <input type="password" id="password" autocomplete="new-password">
+          <button type="button" class="pw-toggle" id="pw-toggle">Show</button>
+        </div>
+        <div class="strength-bar"><div class="strength-fill" id="strength-fill"></div></div>
+        <div class="strength-text" id="strength-text">Use at least 8 characters.</div>
+        <div class="field-error" id="password-error"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="confirm">Confirm password</label>
+        <input type="password" id="confirm" autocomplete="new-password">
+        <div class="field-error" id="confirm-error"></div>
+      </div>
+
+      <button class="btn" id="register-btn">Create account</button>
+      <p class="field-error" id="form-error" style="text-align:center;margin-top:10px;"></p>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+      <p class="demo-note">Demo mode: no real account is created until the backend is connected.</p>
+    </div>
+  </div>
+
+  <script src="js/register.js"></script>
+</body>
+</html>

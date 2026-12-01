@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge & Documents | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="Knowledge & Documents">
+
+  <div id="app-sidebar"></div>
+
+  <div class="main">
+    <div id="app-topbar"></div>
+
+    <div class="content">
+
+      <!-- Upload area -->
+      <div class="card">
+        <h3 class="section-title">Upload documents</h3>
+        <div class="upload-area" id="upload-area">
+          <div class="icon">📄</div>
+          <strong>Click to choose files or drag and drop them here</strong>
+          <p>Supported: PDF, DOCX, XLSX, CSV (max 10 MB each)</p>
+        </div>
+        <input type="file" id="file-input" multiple accept=".pdf,.docx,.xlsx,.csv" hidden>
+        <p id="upload-message" style="margin-top:10px;font-size:14px;color:#dc2626;"></p>
+      </div>
+
+      <!-- Document list -->
+      <div class="card doc-section">
+        <h3 class="section-title">Your documents</h3>
+        <table class="doc-table">
+          <thead>
+            <tr><th>Name</th><th>Type</th><th>Size</th><th>Status</th><th></th></tr>
+          </thead>
+          <tbody id="doc-list"></tbody>
+        </table>
+      </div>
+
+      <!-- Knowledge Graph panel -->
+      <div class="card doc-section">
+        <h3 class="section-title">Knowledge Graph</h3>
+        <div class="graph-placeholder">
+          <div class="icon">🕸️</div>
+          <strong>Knowledge Graph will appear here</strong>
+          <p>After the backend processes your documents, the entities and relationships will be shown as an interactive graph.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/documents.js"></script>
+</body>
+</html>

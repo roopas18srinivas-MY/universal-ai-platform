@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progress Report | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="Progress Report">
+
+  <div id="app-sidebar"></div>
+
+  <div class="main">
+    <div id="app-topbar"></div>
+
+    <div class="content">
+
+      <div class="notice no-print">
+        Demo data: these numbers are samples. Real activity will appear after the backend is connected.
+      </div>
+
+      <div class="report-head">
+        <div>
+          <h3 id="student-name">Student</h3>
+          <p id="student-info"></p>
+          <p id="report-date"></p>
+        </div>
+        <button class="btn no-print" id="print-btn">🖨️ Print / Save as PDF</button>
+      </div>
+
+      <div class="grid">
+        <div class="card"><h3>Questions Asked</h3><div class="number" id="stat-questions">0</div></div>
+        <div class="card"><h3>Documents Uploaded</h3><div class="number" id="stat-documents">0</div></div>
+        <div class="card"><h3>Discussions Joined</h3><div class="number" id="stat-discussions">0</div></div>
+        <div class="card"><h3>Contributions Made</h3><div class="number" id="stat-contributions">0</div></div>
+      </div>
+
+      <div class="chart-grid">
+        <div class="card">
+          <h3 class="section-title">Questions by topic</h3>
+          <div class="chart-box short"><canvas id="topic-chart"></canvas></div>
+        </div>
+        <div class="card">
+          <h3 class="section-title">Activity this week</h3>
+          <div class="chart-box short"><canvas id="week-chart"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <h3 class="section-title">Recent activity</h3>
+        <ul class="activity-list" id="activity-list"></ul>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/progress.js"></script>
+</body>
+</html>

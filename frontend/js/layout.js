@@ -1,3 +1,12 @@
+// Apply the saved theme (light or dark) on every page
+try {
+  const savedSettings = JSON.parse(localStorage.getItem("settings"));
+  if (savedSettings && savedSettings.theme === "dark") {
+    document.documentElement.dataset.theme = "dark";
+  }
+} catch (e) {
+  // ignore damaged data and keep the light theme
+}
 // Pages shown in the sidebar: [label, file name]
 const pages = [
   ["🏠 Home", "index.html"],
@@ -31,4 +40,20 @@ sidebar.innerHTML = `<div class="logo">🧠 Universal AI Platform</div>${links}`
 const title = document.body.dataset.title || "Dashboard";
 const topbar = document.getElementById("app-topbar");
 topbar.className = "topbar";
-topbar.innerHTML = `<h2>${title}</h2><div class="user-chip">👤 Student</div>`;
+
+const heading = document.createElement("h2");
+heading.textContent = title;
+
+// Show the saved profile name, if the user has saved one
+let displayName = "Student";
+try {
+  const saved = JSON.parse(localStorage.getItem("profile"));
+  if (saved && saved.name) displayName = saved.name;
+} catch (e) {
+  // ignore damaged data and keep the default name
+}
+const chip = document.createElement("div");
+chip.className = "user-chip";
+chip.textContent = "👤 " + displayName;
+
+topbar.append(heading, chip);

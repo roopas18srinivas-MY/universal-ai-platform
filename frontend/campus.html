@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="Campus Connect">
+
+  <div id="app-sidebar"></div>
+
+  <div class="main">
+    <div id="app-topbar"></div>
+
+    <div class="content">
+      <div class="campus-layout">
+
+        <!-- LEFT: rooms, create form, members -->
+        <div class="campus-side">
+
+          <div class="card">
+            <h3 class="section-title">Discussion rooms</h3>
+            <div id="room-list"></div>
+          </div>
+
+          <div class="card">
+            <h3 class="section-title">Create a room</h3>
+            <div class="form-row">
+              <label for="room-name">Room name</label>
+              <input type="text" id="room-name" placeholder="e.g. Operating Systems Group" maxlength="50">
+            </div>
+            <div class="form-row">
+              <label for="room-topic">Topic (optional)</label>
+              <input type="text" id="room-topic" placeholder="e.g. Deadlocks" maxlength="50">
+            </div>
+            <button class="btn" id="create-btn">Create room</button>
+            <p class="small-msg" id="create-msg" style="color:#dc2626;"></p>
+          </div>
+
+          <div class="card">
+            <h3 class="section-title">Members</h3>
+            <div id="member-list"><p class="hint">Open a room to see its members.</p></div>
+            <div class="invite-row">
+              <input type="text" id="invite-input" placeholder="Username or email" maxlength="60" disabled>
+              <button class="btn" id="invite-btn" disabled>Invite</button>
+            </div>
+            <p class="small-msg" id="invite-msg"></p>
+          </div>
+
+        </div>
+
+        <!-- RIGHT: chat -->
+        <div class="chat-box">
+          <div class="room-header">
+            <h3 id="room-title">No room selected</h3>
+            <p id="room-subtitle">Choose a room on the left or create a new one.</p>
+          </div>
+
+          <div class="messages" id="messages">
+            <p class="empty-hint">Select a room to start chatting.</p>
+          </div>
+
+          <div class="chat-input">
+            <input type="text" id="msg-input" placeholder="Type a message. Start with @ai to ask the AI assistant" autocomplete="off" disabled>
+            <button class="ai-btn" id="ai-btn" disabled>@ai</button>
+            <button id="send-btn" disabled>Send</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/campus.js"></script>
+</body>
+</html>

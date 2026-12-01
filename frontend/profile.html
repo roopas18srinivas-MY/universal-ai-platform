@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="Student Profile">
+
+  <div id="app-sidebar"></div>
+
+  <div class="main">
+    <div id="app-topbar"></div>
+
+    <div class="content">
+      <div class="card">
+
+        <div class="profile-head">
+          <div class="avatar" id="avatar">S</div>
+          <div>
+            <h3 id="head-name">Your name</h3>
+            <p id="head-info">Fill in your details below</p>
+          </div>
+        </div>
+
+        <div class="form-cols">
+          <div class="form-row">
+            <label for="name">Full name *</label>
+            <input type="text" id="name" maxlength="60">
+          </div>
+          <div class="form-row">
+            <label for="email">Email *</label>
+            <input type="text" id="email" maxlength="80">
+          </div>
+          <div class="form-row">
+            <label for="roll">Roll number</label>
+            <input type="text" id="roll" maxlength="30">
+          </div>
+        </div>
+
+        <div class="form-cols">
+          <div class="form-row">
+            <label for="branch">Branch</label>
+            <select id="branch">
+              <option value="">Select branch</option>
+              <option>CSE</option>
+              <option>CSE (AI &amp; ML)</option>
+              <option>ISE</option>
+              <option>ECE</option>
+              <option>EEE</option>
+              <option>Mechanical</option>
+              <option>Civil</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="year">Year</label>
+            <select id="year">
+              <option value="">Select year</option>
+              <option>1st year</option>
+              <option>2nd year</option>
+              <option>3rd year</option>
+              <option>4th year</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="college">College</label>
+            <input type="text" id="college" maxlength="80">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="interests">Interests (separate with commas)</label>
+          <input type="text" id="interests" placeholder="e.g. Machine Learning, Databases, Web Development" maxlength="120">
+        </div>
+
+        <div class="form-row">
+          <label for="bio">About you</label>
+          <textarea id="bio" maxlength="300"></textarea>
+        </div>
+
+        <button class="btn" id="save-btn">Save profile</button>
+        <p class="small-msg" id="message"></p>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="display:block;">
+
+  <div class="auth-page">
+    <div class="auth-card">
+      <h1>🧠 Welcome back</h1>
+      <p class="sub">Log in to the Universal AI Knowledge &amp; Intelligence Platform.</p>
+
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="text" id="email" autocomplete="email">
+        <div class="field-error" id="email-error"></div>
+      </div>
+
+      <div class="form-row">
+        <label for="password">Password</label>
+        <div class="pw-wrap">
+          <input type="password" id="password" autocomplete="current-password">
+          <button type="button" class="pw-toggle" id="pw-toggle">Show</button>
+        </div>
+        <div class="field-error" id="password-error"></div>
+      </div>
+
+      <button class="btn" id="login-btn">Log in</button>
+      <p class="field-error" id="form-error" style="text-align:center;margin-top:10px;"></p>
+
+      <p class="auth-switch">New here? <a href="register.html">Create an account</a></p>
+      <p class="demo-note">Demo mode: any valid email and password will work until the backend is connected.</p>
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

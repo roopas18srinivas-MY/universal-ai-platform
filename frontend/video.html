@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Generation | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="Video Generation">
+
+  <div id="app-sidebar"></div>
+
+  <div class="main">
+    <div id="app-topbar"></div>
+
+    <div class="content">
+
+      <div class="card">
+        <h3 class="section-title">Create a personalised educational video</h3>
+
+        <div class="form-row">
+          <label for="topic">Topic</label>
+          <input type="text" id="topic" placeholder="e.g. How does a neural network learn?">
+        </div>
+
+        <div class="form-cols">
+          <div class="form-row">
+            <label for="level">Level</label>
+            <select id="level">
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="language">Language</label>
+            <select id="language">
+              <option>English</option>
+              <option>Hindi</option>
+              <option>Kannada</option>
+              <option>Telugu</option>
+              <option>Tamil</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="length">Length</label>
+            <select id="length">
+              <option>1 minute</option>
+              <option>2 minutes</option>
+              <option>3 minutes</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn" id="generate-btn">Generate video</button>
+        <p class="error-text" id="error"></p>
+      </div>
+
+      <!-- Progress (hidden until generation starts) -->
+      <div class="card mt" id="progress-card" hidden>
+        <h3 class="section-title">Generating...</h3>
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <ul class="step-list" id="step-list"></ul>
+      </div>
+
+      <!-- Result -->
+      <div class="card mt">
+        <h3 class="section-title">Your video</h3>
+        <div class="video-result" id="video-result">
+          <div style="font-size:40px;">🎬</div>
+          <p>Your generated video will appear here.</p>
+        </div>
+      </div>
+
+      <!-- History -->
+      <div class="card mt">
+        <h3 class="section-title">Recent requests</h3>
+        <ul class="history-list" id="history-list">
+          <li style="color:#6b7280;">No videos generated yet.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/video.js"></script>
+</body>
+</html>

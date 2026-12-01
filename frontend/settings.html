@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="Settings">
+
+  <div id="app-sidebar"></div>
+
+  <div class="main">
+    <div id="app-topbar"></div>
+
+    <div class="content">
+
+      <div class="card">
+        <h3 class="section-title">Appearance</h3>
+        <div class="setting-row">
+          <div>
+            <strong>Theme</strong>
+            <small>Choose a light or dark look for every page.</small>
+          </div>
+          <select id="theme">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <h3 class="section-title">Language</h3>
+        <div class="setting-row">
+          <div>
+            <strong>Interface language</strong>
+            <small>Saved for later. The interface is English only for now.</small>
+          </div>
+          <select id="ui-language">
+            <option>English</option>
+            <option>Hindi</option>
+            <option>Kannada</option>
+            <option>Telugu</option>
+            <option>Tamil</option>
+          </select>
+        </div>
+        <div class="setting-row">
+          <div>
+            <strong>AI answer language</strong>
+            <small>The language you want chatbot answers in (used when the backend is connected).</small>
+          </div>
+          <select id="answer-language">
+            <option>English</option>
+            <option>Hindi</option>
+            <option>Kannada</option>
+            <option>Telugu</option>
+            <option>Tamil</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <h3 class="section-title">AI answers</h3>
+        <div class="setting-row">
+          <div>
+            <strong>Show source references</strong>
+            <small>Display which document each answer came from.</small>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="show-sources">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="setting-row">
+          <div>
+            <strong>Read answers aloud</strong>
+            <small>Speak chatbot replies automatically.</small>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="auto-speak">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="card mt">
+        <h3 class="section-title">Account and data</h3>
+        <div class="setting-row">
+          <div>
+            <strong>Log out</strong>
+            <small>Go back to the login page.</small>
+          </div>
+          <button class="btn secondary" id="logout-btn">Log out</button>
+        </div>
+        <div class="setting-row">
+          <div>
+            <strong>Clear saved data</strong>
+            <small>Removes your profile and settings stored in this browser.</small>
+          </div>
+          <button class="btn danger" id="clear-btn">Clear data</button>
+        </div>
+      </div>
+
+      <p class="small-msg" id="message" style="color:#065f46;"></p>
+
+    </div>
+  </div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/settings.js"></script>
+</body>
+</html>

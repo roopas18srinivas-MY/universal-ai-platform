@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice | Universal AI Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title="Voice">
+
+  <div id="app-sidebar"></div>
+
+  <div class="main">
+    <div id="app-topbar"></div>
+
+    <div class="content">
+
+      <!-- Voice input -->
+      <div class="card">
+        <h3 class="section-title">🎙️ Voice input (speech to text)</h3>
+
+        <div class="form-row">
+          <label for="speech-lang">Speaking language</label>
+          <select id="speech-lang">
+            <option value="en-IN">English (India)</option>
+            <option value="en-US">English (US)</option>
+            <option value="hi-IN">Hindi</option>
+            <option value="kn-IN">Kannada</option>
+            <option value="te-IN">Telugu</option>
+            <option value="ta-IN">Tamil</option>
+          </select>
+        </div>
+
+        <div class="btn-row">
+          <button class="mic-btn" id="mic-btn">🎙️ Start listening</button>
+          <button class="btn secondary" id="clear-btn">Clear</button>
+        </div>
+        <p class="hint">Allow the microphone when the browser asks. Use Chrome or Edge.</p>
+        <p class="error-text" id="mic-error"></p>
+
+        <div class="form-row" style="margin-top:14px;">
+          <label for="transcript">Transcript</label>
+          <textarea id="transcript" placeholder="Your spoken words will appear here..."></textarea>
+        </div>
+      </div>
+
+      <!-- Voice output -->
+      <div class="card mt">
+        <h3 class="section-title">🔊 Voice output (text to speech)</h3>
+
+        <div class="form-row">
+          <label for="speak-text">Text to read aloud</label>
+          <textarea id="speak-text">Hello! Welcome to the Universal AI Knowledge and Intelligence Platform.</textarea>
+        </div>
+
+        <div class="form-cols">
+          <div class="form-row">
+            <label for="voice-select">Voice</label>
+            <select id="voice-select"></select>
+          </div>
+          <div class="form-row">
+            <label for="rate">Speed: <span id="rate-label">1.0</span>x</label>
+            <input type="range" id="rate" min="0.5" max="2" step="0.1" value="1" style="width:100%;">
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn" id="speak-btn">▶ Speak</button>
+          <button class="btn secondary" id="stop-btn">■ Stop</button>
+        </div>
+        <p class="error-text" id="speak-error"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/voice.js"></script>
+</body>
+</html>
